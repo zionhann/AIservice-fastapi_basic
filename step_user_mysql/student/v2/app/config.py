@@ -7,6 +7,10 @@
 # =====================================================================
 import os
 
+from dotenv import load_dotenv
+
+load_dotenv()  # v2/.env 를 읽어 환경변수로 등록 (이미 설정된 환경변수가 우선)
+
 # TODO 1-1: 아래 5개 설정을 os.getenv로 작성하세요.
 #   DB_HOST     기본값 "127.0.0.1"
 #   DB_PORT     기본값 "3306"   ← 문자열로 들어오므로 int(...)로 감싸기
@@ -15,3 +19,9 @@ import os
 #   DB_NAME     기본값 "fastapi_db"
 #
 #   예) DB_HOST = os.getenv("DB_HOST", "127.0.0.1")
+
+DB_HOST = os.getenv("DB_HOST", "127.0.0.1")
+DB_PORT = int(os.getenv("DB_PORT", "3306"))
+DB_USER = os.getenv("DB_USER", "root")
+DB_PASSWORD = os.getenv("DB_PASSWORD", "")
+DB_NAME = os.getenv("DB_NAME", "fastapi_db")

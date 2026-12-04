@@ -8,3 +8,4 @@ cryptography==50.0.2          # MySQL 8 기본 인증(caching_sha2_password) 접
 bcrypt==4.0.1                 # 루트 requirements(passlib 1.7.4)와 같은 버전
 python-multipart==0.0.32      # HTML <form> 데이터(Form) 처리
 jinja2==3.1.6
+python-dotenv==1.2.4         # .env 파일 → 환경변수
